@@ -13,6 +13,7 @@
   * name
   * description
   * balance
+  * currency
   * created_at
   * updated_at
 
