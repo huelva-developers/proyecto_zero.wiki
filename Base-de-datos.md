@@ -25,11 +25,14 @@
   * created_at
   * updated_at
 
-* reports
+* tags
   * id
-  * user_id
   * name
-  * start_date
-  * end_date
-  * created_at
-  * updated_at
+ 
+* users_tags
+  * tag_id
+  * user_id
+
+* transactions_tags
+  * tag_id
+  * transaction_id
