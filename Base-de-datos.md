@@ -30,7 +30,7 @@
 
 * tag
   * id
-  * father_id
+  * parent_id
   * name
   * icon
-  * expense_income
+  * type
