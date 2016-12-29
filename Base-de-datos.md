@@ -5,6 +5,7 @@
   * last_name
   * password
   * last_login
+  * avatar
   * created_at
   * updated_at
 
