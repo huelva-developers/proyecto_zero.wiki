@@ -21,14 +21,14 @@
 * transaction
   * id
   * bank_account_id
-  * tag_id
+  * category_id
   * date
   * amount
   * balance
   * created_at
   * updated_at
 
-* tag
+* category
   * id
   * parent_id
   * name
