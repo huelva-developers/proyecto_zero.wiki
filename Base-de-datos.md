@@ -32,4 +32,5 @@
   * id
   * father_id
   * name
+  * icon
   * expense_income
