@@ -1,4 +1,4 @@
-* users
+* user
   * id
   * email
   * first_name
@@ -8,7 +8,7 @@
   * created_at
   * updated_at
 
-* accounts
+* bank_account
   * id
   * user_id
   * name
@@ -18,23 +18,23 @@
   * created_at
   * updated_at
 
-* transactions
+* transaction
   * id
-  * account_id
+  * bank_account_id
   * date
   * amount
   * balance
   * created_at
   * updated_at
 
-* tags
+* tag
   * id
   * name
  
-* users_tags
+* users_tag
   * tag_id
   * user_id
 
-* transactions_tags
+* transactions_tag
   * tag_id
   * transaction_id
