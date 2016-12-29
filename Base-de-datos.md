@@ -30,6 +30,7 @@
 
 * category
   * id
+  * user_id
   * parent_id
   * name
   * icon
