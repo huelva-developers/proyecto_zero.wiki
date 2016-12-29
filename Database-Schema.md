@@ -1,2 +1,2 @@
 * Tabla
-** Campo 1 : Tipo
+⋅⋅* Campo : Tipo
