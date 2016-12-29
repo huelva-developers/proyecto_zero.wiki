@@ -21,6 +21,7 @@
 * transaction
   * id
   * bank_account_id
+  * tag_id
   * date
   * amount
   * balance
@@ -29,12 +30,6 @@
 
 * tag
   * id
+  * father_id
   * name
- 
-* users_tag
-  * tag_id
-  * user_id
-
-* transactions_tag
-  * tag_id
-  * transaction_id
+  * expense_income
