@@ -19,16 +19,6 @@
   * created_at
   * updated_at
 
-* transaction
-  * id
-  * bank_account_id
-  * category_id
-  * date
-  * amount
-  * balance
-  * created_at
-  * updated_at
-
 * category
   * id
   * user_id
@@ -36,3 +26,13 @@
   * name
   * icon
   * type
+
+* transaction
+  * id
+  * bank_account_id
+  * category_id
+  * description
+  * date
+  * amount
+  * created_at
+  * updated_at
