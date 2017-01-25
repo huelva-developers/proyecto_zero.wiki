@@ -13,8 +13,8 @@ Pantalla donde el usuario se podrá loguear usando email y contraseña, si el us
 * Comunes (cabecera y pie)
 * Campo texto: Email
 * Campo texto: Contraseña
-* Botón principal: Entrar
-* Enlace: Crear un nuevo usuario
+* Botón principal: [[Entrar|dashboard]]
+* Enlace: [[Crear un nuevo usuario|registro]]
 * Enlace: Recuperar contraseña
 
 #Registro
@@ -25,6 +25,19 @@ Pantalla donde el usaurio podrá registrarse, para ello solo deberá introducir 
 * Campo texto: Email
 * Campo texto: Contraseña
 * Botón principal: Registrarse
+
+#Dashboard
+
+Esta pantalla será la primera que vea el usuario, en ella podrá encontrar un resumen de sus cuentas así como acceos directos a las operaciones más importantes de la aplicación. Esta pantalla tiene distintas variaciones
+
+* Si el usuario no tiene ninguna cuenta creada, solo verá un botón para [[crear su primera cuenta|registro]]
+* Si el usuario no tiene ningún movimiento creado, aparecerá un aviso para que empiece a [[crear movimientos|registro]]
+
+Paneles del dashboard:
+
+Gastos vs ingresos por meses
+Resumen gastos último mes (gráfica tarta con categorías)
+Resumen ingresos último mes (gráfica tarta con categorías)
 
 #Alta/Modificación de cuentas
 
@@ -59,19 +72,9 @@ Pantalla donde el usuario podrá crear movimientos nuevos, si así lo decide, po
 
 Cada una de las entidades tendrá una pantalla de listado, donde se listarán los campos más significativos de cada una, con la posibilidad de seleccionar uno o varios items, en esta pantalla se podrán borrar o modificar elementos haciendo clicks en los botones correspondientes.
 
-#Dashboard
+#Modificación del perfil
 
-Esta pantalla será la primera que vea el usuario, en ella podrá encontrar un resumen de sus cuentas así como acceos directos a las operaciones más importantes de la aplicación. Esta pantalla tiene distintas variaciones
-
-* Si el usuario no tiene ninguna cuenta creada, solo verá un botón para crear su primera cuenta
-* Si el usuario no tiene ningún movimiento creado, aparecerá un aviso para que empiece a crear movimientos
-
-Paneles del dashboard:
-
-Gastos vs ingresos por meses
-Resumen gastos último mes (gráfica tarta con categorías)
-Resumen ingresos último mes (gráfica tarta con categorías)
-
+Tareas básicas del usuario, cambiar su avatar (por defecto que se use gravatar.com), especificar nombre y apellidos y cambiar contraseña.
 
 #Fuera del MVP
 
