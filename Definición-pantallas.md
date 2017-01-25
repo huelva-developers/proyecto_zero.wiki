@@ -38,6 +38,7 @@ Paneles del dashboard:
 1. Gastos vs ingresos por meses (últimos x meses)
 2. Resumen gastos último mes (gráfica tarta con categorías)
 3. Resumen ingresos último mes (gráfica tarta con categorías)
+4. Estado de cada cuenta
 
 #Alta/Modificación de cuentas
 
