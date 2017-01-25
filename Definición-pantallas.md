@@ -35,9 +35,9 @@ Esta pantalla será la primera que vea el usuario, en ella podrá encontrar un r
 
 Paneles del dashboard:
 
-Gastos vs ingresos por meses
-Resumen gastos último mes (gráfica tarta con categorías)
-Resumen ingresos último mes (gráfica tarta con categorías)
+1. Gastos vs ingresos por meses
+2. Resumen gastos último mes (gráfica tarta con categorías)
+3. Resumen ingresos último mes (gráfica tarta con categorías)
 
 #Alta/Modificación de cuentas
 
