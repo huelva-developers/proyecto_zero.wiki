@@ -4,7 +4,7 @@ Definición de elementos que aparecerán en varias páginas
 
 * Cabecera: Logo de la app
 * Pie: Enlaces legales, contacto, etc.
-* Cabecera de usuario logueado: Logo de la app y menú: [[Dashboard|#dashboard]], [[Cuentas|#altamodificación-de-cuentas]], [[Categorías|#altamodificación-de-categorías]], [[Movimientos|#altamodificación-de-movimientos]], [[Perfil|#perfil]]
+* Cabecera de usuario logueado: Logo de la app y menú: [Dashboard](#dashboard), [[Cuentas|#altamodificación-de-cuentas]], [[Categorías|#altamodificación-de-categorías]], [[Movimientos|#altamodificación-de-movimientos]], [[Perfil|#perfil]]
 
 #Login
 
