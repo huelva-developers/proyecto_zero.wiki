@@ -64,7 +64,7 @@ Cada una de las entidades tendrá una pantalla de listado, donde se listarán lo
 Esta pantalla será la primera que vea el usuario, en ella podrá encontrar un resumen de sus cuentas así como acceos directos a las operaciones más importantes de la aplicación. Esta pantalla tiene distintas variaciones
 
 * Si el usuario no tiene ninguna cuenta creada, solo verá un botón para crear su primera cuenta
-* Si el usuario no tiene ningún movimiento creado, aparecerá un aviso para que empiece a crear/importar movimientos
+* Si el usuario no tiene ningún movimiento creado, aparecerá un aviso para que empiece a crear movimientos
 
 Paneles del dashboard:
 
