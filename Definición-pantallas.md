@@ -4,7 +4,7 @@ Definición de elementos que aparecerán en varias páginas
 
 * Cabecera: Logo de la app
 * Pie: Enlaces legales, contacto, etc.
-* Cabecera de usuario logueado: Logo de la app y menú: [Dashboard](#dashboard), [[Cuentas|#altamodificación-de-cuentas]], [[Categorías|#altamodificación-de-categorías]], [[Movimientos|#altamodificación-de-movimientos]], [[Perfil|#perfil]]
+* Cabecera de usuario logueado: Logo de la app y menú: [Dashboard](#dashboard), [Cuentas](#altamodificación-de-cuentas), [Categorías](#altamodificación-de-categorías), [Movimientos](#altamodificación-de-movimientos), [Perfil](#perfil)
 
 #Login
 
@@ -13,8 +13,8 @@ Pantalla donde el usuario se podrá loguear usando email y contraseña, si el us
 * Comunes (cabecera y pie)
 * Campo texto: Email
 * Campo texto: Contraseña
-* Botón principal: [[Entrar|#dashboard]]
-* Enlace: [[Crear un nuevo usuario|#registro]]
+* Botón principal: [Entrar](#dashboard)
+* Enlace: [Crear un nuevo usuario](#registro)
 * Enlace: Recuperar contraseña
 
 #Registro
@@ -30,8 +30,8 @@ Pantalla donde el usaurio podrá registrarse, para ello solo deberá introducir 
 
 Esta pantalla será la primera que vea el usuario, en ella podrá encontrar un resumen de sus cuentas así como acceos directos a las operaciones más importantes de la aplicación. Esta pantalla tiene distintas variaciones
 
-* Si el usuario no tiene ninguna cuenta creada, solo verá un botón para [[crear su primera cuenta|#altamodificación-de-cuentas]]
-* Si el usuario no tiene ningún movimiento creado, aparecerá un aviso para que empiece a [[crear movimientos|#altamodificación-de-movimientos]]
+* Si el usuario no tiene ninguna cuenta creada, solo verá un botón para [crear su primera cuenta](#altamodificación-de-cuentas)
+* Si el usuario no tiene ningún movimiento creado, aparecerá un aviso para que empiece a [crear movimientos](#altamodificación-de-movimientos)
 
 Paneles del dashboard:
 
@@ -41,7 +41,7 @@ Resumen ingresos último mes (gráfica tarta con categorías)
 
 #Alta/Modificación de cuentas
 
-En esta pantalla el usuario podrá añadir/modificar cuentas donde más adelante podrá [[asignar movimientos|#altamodificación-de-movimientos]], estas cuentas no tienen por que ser 'bancarias'.
+En esta pantalla el usuario podrá añadir/modificar cuentas donde más adelante podrá [asignar movimientos](#altamodificación-de-movimientos), estas cuentas no tienen por que ser 'bancarias'.
 
 * Comunes (cabecera de usuario logueado)
 * Campo texto: nombre de cuenta
