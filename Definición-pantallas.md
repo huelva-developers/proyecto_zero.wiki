@@ -19,7 +19,7 @@ Pantalla donde el usuario se podrá loguear usando email y contraseña, si el us
 
 #Registro
 
-Pantalla donde el usaurio podrá registrarse, para ello solo deberá introducir un email y contraseña, el proceso le enviará un email para confirmar el registro, si el usuario existe y la contraseña es válida, podría servir también como formulario de login.
+Pantalla donde el usuario podrá registrarse, para ello solo deberá introducir un email y contraseña, el proceso le enviará un email para confirmar el registro, si el usuario existe y la contraseña es válida, podría servir también como formulario de login.
 
 * Comunes
 * Campo texto: Email
